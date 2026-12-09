@@ -6,15 +6,30 @@ class Plant:
     age: str
 
     def show(self) -> None:
-        print (self.name, ":", self.Height, "cm,", self.Age, "days old")
+        print(f"{self.name}: {self.height}cm, {self.age} days old")
+
 
 def main() -> None:
+    print("=== Garden Plant Registry ===")
     rose = Plant()
     rose.name = "Rose"
-    rose.Height = "25"
-    rose.Age = "30"
+    rose.height = "25"
+    rose.age = "30"
+
+    sunflower = Plant()
+    sunflower.name = "Sunflower"
+    sunflower.height = "80"
+    sunflower.age = "45"
+
+    cactus = Plant()
+    cactus.name = "Cactus"
+    cactus.height = "15"
+    cactus.age = "120"
 
     rose.show()
+    sunflower.show()
+    cactus.show()
+
 
 if __name__ == "__main__":
     main()
