@@ -54,7 +54,8 @@ class Flower(Plant):
     bloomed = False
     color: str
 
-    def __init__(self, name: str, height: float, days: int, color: str) -> None:
+    def __init__(self, name: str, height: float,
+                 days: int, color: str) -> None:
         super().__init__(name, height, days)
         self.color = color
 
@@ -74,12 +75,15 @@ class Flower(Plant):
 class Tree(Plant):
     trunk_diameter: float
 
-    def __init__(self, name: str, height: float, days: int, diameter: float) -> None:
+    def __init__(self, name: str, height: float,
+                 days: int, diameter: float) -> None:
         super().__init__(name, height, days)
         self.trunk_diameter = diameter
 
     def produce_shade(self) -> None:
-        print(f" Tree {self._name} now produces a shade of {round(self._height, 1)}cm long and {round(self.trunk_diameter, 1)}cm wide")
+        print(f" Tree {self._name} now produces a shade"
+              f"of {round(self._height, 1)}cm long"
+              f"and {round(self.trunk_diameter, 1)}cm wide")
 
     def show(self) -> None:
         super().show()
@@ -90,7 +94,8 @@ class Vegetable(Plant):
     harvest_season: str
     nutritional_value: int
 
-    def __init__(self, name: str, height: float, days: int, season: str, value: int) -> None:
+    def __init__(self, name: str, height: float,
+                 days: int, season: str, value: int) -> None:
         super().__init__(name, height, days)
         self.harvest_season = season
         self.nutritional_value = value
